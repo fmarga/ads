@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton+SC&family=Archivo+Black&family=Darker+Grotesque:wght@300..900&display=swap"
+        rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Petshop da Bisteca</title>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav class="navbar navbar-expand-xl bg-navbar">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="index.html">Petshop da Bisteca</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="sobre.html">Sobre</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="produtos.html">Produtos</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="servicos.html">Serviços</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="contato.html">Contato</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container pb-5" style="max-width: 1000px;">
+        <!-- Header -->
+        <div class="text-white text-center p-5 rounded-3 mb-5" style="background: #313031;">
+            <h1 class="fw-bold">CONTATO</h1>
+            <p class="mb-0 opacity-75">Tem alguma dúvida ou quer agendar um serviço? Entre em contato conosco!</p>
+        </div>
+
+        <!-- Card de contato -->
+        <div class="card border-0 shadow mb-4">
+            <!-- Formulário de Agendamento -->
+            <div class="card border-0 shadow mb-4">
+                <div class="card-body p-4">
+                    <h3 class="fw-bold mb-2">Agende Banho e Tosa</h3>
+                    <p class="text-muted mb-4">Preencha os dados abaixo para agendar o serviço para o seu pet.</p>
+
+                    <form>
+                        <!-- DADOS DO CLIENTE -->
+                        <h4 class="fw-bold mb-3">Dados do Cliente</h4>
+
+                        <div class="row g-3 mb-3">
+                            <div class="col-md-6">
+                                <label for="nomeCliente" class="form-label">Nome completo *</label>
+                                <input type="text" class="form-control" id="nomeCliente"
+                                    placeholder="Digite seu nome completo" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="cpf" class="form-label">CPF *</label>
+                                <input type="text" class="form-control" id="cpf" placeholder="000.000.000-00" required>
+                            </div>
+                        </div>
+
+                        <div class="row g-3 mb-3">
+                            <div class="col-md-6">
+                                <label class="form-label">Sexo *</label>
+                                <div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="radio" name="sexo" id="sexoF"
+                                            value="feminino" required>
+                                        <label class="form-check-label" for="sexoF">Feminino</label>
+                                    </div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="radio" name="sexo" id="sexoM"
+                                            value="masculino">
+                                        <label class="form-check-label" for="sexoM">Masculino</label>
+                                    </div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="radio" name="sexo" id="sexoO"
+                                            value="outro">
+                                        <label class="form-check-label" for="sexoO">Outro</label>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="telefone" class="form-label">Telefone / WhatsApp *</label>
+                                <input type="tel" class="form-control" id="telefone" placeholder="(51) 99999-9999"
+                                    required>
+                            </div>
+                        </div>
+
+                        <div class="row g-3 mb-3">
+                            <div class="col-md-6">
+                                <label for="email" class="form-label">E-mail *</label>
+                                <input type="email" class="form-control" id="email" placeholder="seuemail@exemplo.com"
+                                    required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="endereco" class="form-label">Endereço *</label>
+                                <input type="text" class="form-control" id="endereco" placeholder="Rua, número - Bairro"
+                                    required>
+                            </div>
+                        </div>
+
+                        <hr class="my-4">
+
+                        <!-- DADOS DO PET -->
+                        <h4 class="fw-bold mb-3">Dados do Pet</h4>
+
+                        <div class="row g-3 mb-3">
+                            <div class="col-md-4">
+                                <label for="nomePet" class="form-label">Nome do pet *</label>
+                                <input type="text" class="form-control" id="nomePet" placeholder="Nome do seu pet"
+                                    required>
+                            </div>
+                            <div class="col-md-4">
+                                <label for="raca" class="form-label">Raça *</label>
+                                <input type="text" class="form-control" id="raca" placeholder="Ex: Labrador, SRD..."
+                                    required>
+                            </div>
+                            <div class="col-md-4">
+                                <label for="idade" class="form-label">Idade (anos) *</label>
+                                <input type="number" class="form-control" id="idade" min="0" max="30"
+                                    placeholder="Ex: 3" required>
+                            </div>
+                        </div>
+
+                        <div class="row g-3 mb-3">
+                            <div class="col-md-6">
+                                <label for="porte" class="form-label">Porte *</label>
+                                <select class="form-select" id="porte" required>
+                                    <option value="" selected disabled>Selecione o porte</option>
+                                    <option value="pequeno">Pequeno (até 10kg)</option>
+                                    <option value="medio">Médio (10kg a 25kg)</option>
+                                    <option value="grande">Grande (acima de 25kg)</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="especie" class="form-label">Espécie *</label>
+                                <select class="form-select" id="especie" required>
+                                    <option value="" selected disabled>Selecione a espécie</option>
+                                    <option value="cao">Cão</option>
+                                    <option value="gato">Gato</option>
+                                    <option value="outro">Outro</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <hr class="my-4">
+
+                        <!-- ESCOLHA DO SERVIÇO -->
+                        <h4 class="fw-bold mb-3">Serviço</h4>
+
+                        <div class="row g-3 mb-3">
+                            <div class="col-md-6">
+                                <label class="form-label">Selecione o(s) serviço(s) *</label>
+                                <div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="servBanho" value="banho">
+                                        <label class="form-check-label" for="servBanho">Banho Completo</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="servTosaHigienica"
+                                            value="tosa_higienica">
+                                        <label class="form-check-label" for="servTosaHigienica">Tosa Higiênica</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="servTosaCompleta"
+                                            value="tosa_completa">
+                                        <label class="form-check-label" for="servTosaCompleta">Tosa Completa</label>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Método de agendamento *</label>
+                                <div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="metodo" id="teleBusca"
+                                            value="tele_busca" required>
+                                        <label class="form-check-label" for="teleBusca">Tele-busca (buscamos e
+                                            devolvemos seu pet)</label>
+                                    </div>
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="radio" name="metodo" id="entregaLocal"
+                                            value="entrega_local">
+                                        <label class="form-check-label" for="entregaLocal">Entrega do pet no
+                                            local</label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <hr class="my-4">
+
+                        <!-- AGENDAMENTO -->
+                        <h4 class="fw-bold mb-3">Agendamento</h4>
+
+                        <div class="row g-3 mb-3">
+                            <div class="col-md-6">
+                                <label for="data" class="form-label">Data *</label>
+                                <input type="date" class="form-control" id="data" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="horario" class="form-label">Horário *</label>
+                                <input type="time" class="form-control" id="horario" min="08:00" max="18:00" required>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="observacoes" class="form-label">Observações</label>
+                            <textarea class="form-control" id="observacoes" rows="3"
+                                placeholder="Alguma informação adicional sobre o pet? (alergias, comportamento, etc.)"></textarea>
+                        </div>
+
+                        <hr class="my-4">
+
+                        <!-- TERMOS E ENVIO -->
+                        <div class="form-check mb-4">
+                            <input class="form-check-input" type="checkbox" id="termos" required>
+                            <label class="form-check-label" for="termos">
+                                Li e concordo com os termos de serviço do Petshop da Bisteca *
+                            </label>
+                        </div>
+
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-dark btn-lg px-5">Agendar serviço</button>
+                            <button type="reset" class="btn btn-outline-dark btn-lg px-5 ms-2">Limpar</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <hr class="my-4">
+
+            <div class="card-body p-4">
+                <h3 class="fw-bold mb-3">FALE CONOSCO</h3>
+                <p class="text-muted mb-4">Nossa equipe está pronta para ajudar você e seu pet. Entre em contato pelos
+                    canais abaixo:</p>
+
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm text-center p-3">
+                            <h6 class="fw-bold mt-2">Telefone / WhatsApp</h6>
+                            <p class="text-muted mb-0">(51) 99999-9999</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm text-center p-3">
+                            <h6 class="fw-bold mt-2">E-mail</h6>
+                            <p class="text-muted mb-0">contato@bistecou.com</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm text-center p-3">
+                            <h6 class="fw-bold mt-2">Endereço</h6>
+                            <p class="text-muted mb-0">Rua dos Pets, 123 - Bairro Bom Fim, Porto Alegre - RS</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </main>
+
+    <footer class="text-center text-muted py-3 mt-auto" style="font-size: 0.85rem;">
+        <div class="container d-flex justify-content-center gap-4 mb-1">
+            <span>(51) 99999-9999</span>
+            <span>contato@bistecou.com</span>
+            <span>Porto Alegre - RS</span>
+            <a href="http://instagram.com" target="_blank" class="text-muted">Instagram</a>
+        </div>
+        <small>Bisteca Petshop &copy;2026 - Alguns direitos reservados</small>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        crossorigin="anonymous"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

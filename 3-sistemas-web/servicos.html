@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton+SC&family=Archivo+Black&family=Darker+Grotesque:wght@300..900&display=swap"
+        rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serviços - Petshop da Bisteca</title>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav class="navbar navbar-expand-xl bg-navbar">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="index.html">Petshop da Bisteca</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="sobre.html">Sobre</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="produtos.html">Produtos</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="servicos.html">Serviços</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="contato.html">Contato</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container pb-5" style="max-width: 1000px;">
+
+        <!-- Header -->
+        <div class="text-white text-center p-5 rounded-3 mb-5" style="background: #313031;">
+            <h1 class="fw-bold">NOSSOS SERVIÇOS</h1>
+            <p class="mb-0 opacity-75">Buscamos e devolvemos seu pet no conforto da sua casa!</p>
+        </div>
+
+        <!-- BANHO E TOSA -->
+        <article class="card border-0 shadow-sm mb-5">
+            <div class="card-body p-4">
+                <h3 class="fw-bold mb-3">BANHO E TOSA</h3>
+                <div id="carouselBanho" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselBanho" data-bs-slide-to="0"
+                            class="active"></button>
+                        <button type="button" data-bs-target="#carouselBanho" data-bs-slide-to="1"></button>
+                        <button type="button" data-bs-target="#carouselBanho" data-bs-slide-to="2"></button>
+                    </div>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <div class="text-center p-4">
+                                <img src="src/servicos/banho_completo.png" alt="Banho Completo"
+                                    class="img-fluid rounded-3 mb-3" style="max-height: 250px; object-fit: contain;">
+                                <h5 class="fw-bold">Banho Completo</h5>
+                                <p class="text-muted">Banho com shampoo e condicionador, secagem completa, limpeza de
+                                    ouvidos e corte de unhas. </br>
+                                    Para cães e gatos de todos os portes.</p>
+                                <div class="d-flex justify-content-center gap-2 flex-wrap mb-2">
+                                    <span class="badge bg-info fs-6 px-3 py-2">Pequeno R$ 70,00</span>
+                                    <span class="badge bg-info fs-6 px-3 py-2">Médio R$ 90,00</span>
+                                    <span class="badge bg-info fs-6 px-3 py-2">Grande R$ 120,00</span>
+                                </div>
+                                <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2">Tele-busca
+                                    disponível</span>
+                                <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2">Tele-busca
+                                    disponível</span>
+                                <div class="mt-3">
+                                    <a href="contato.html" class="btn btn-dark btn-lg">AGENDAR</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="text-center p-4">
+                                <img src="src/servicos/tosa_higienica.png" alt="Tosa Higiênica"
+                                    class="img-fluid rounded-3 mb-3" style="max-height: 250px; object-fit: contain;">
+                                <h5 class="fw-bold">Tosa Higiênica</h5>
+                                <p class="text-muted">Tosa nas regiões íntimas, patas e focinho. Mantém a higiene e o
+                                    conforto do pet entre as tosas completas.</p>
+                                <span class="badge bg-info fs-6 px-3 py-2">R$ 50,00</span>
+                                <br class="mb-2">
+                                <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 mt-2">Tele-busca
+                                    disponível</span>
+                                <div class="mt-3">
+                                    <a href="contato.html" class="btn btn-dark btn-lg">AGENDAR</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="text-center p-4">
+                                <img src="src/servicos/tosa_completa.png" alt="Tosa Completa"
+                                    class="img-fluid rounded-3 mb-3" style="max-height: 250px; object-fit: contain;">
+                                <h5 class="fw-bold">Tosa Completa</h5>
+                                <p class="text-muted">Tosa na máquina ou tesoura em todo o corpo, inclui banho completo.
+                                    Diversos estilos disponíveis conforme a raça.</p>
+                                <div class="d-flex justify-content-center gap-2 flex-wrap mb-2">
+                                    <span class="badge bg-info fs-6 px-3 py-2">Pequeno R$ 100,00</span>
+                                    <span class="badge bg-info fs-6 px-3 py-2">Médio R$ 130,00</span>
+                                    <span class="badge bg-info fs-6 px-3 py-2">Grande R$ 160,00</span>
+                                </div>
+                                <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2">Tele-busca
+                                    disponível</span>
+                                <div class="mt-3">
+                                    <a href="contato.html" class="btn btn-dark btn-lg">AGENDAR</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselBanho"
+                        data-bs-slide="prev" aria-label="Serviço anterior">
+                        <span class="carousel-control-prev-icon bg-dark rounded-circle p-3"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselBanho"
+                        data-bs-slide="next" aria-label="Próximo serviço">
+                        <span class="carousel-control-next-icon bg-dark rounded-circle p-3"></span>
+                    </button>
+                </div>
+            </div>
+        </article>
+
+        <!-- SAÚDE -->
+        <article class="card border-0 shadow-sm mb-5">
+            <div class="card-body p-4">
+                <h3 class="fw-bold mb-3">SAÚDE</h3>
+                <div id="carouselSaude" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselSaude" data-bs-slide-to="0"
+                            class="active"></button>
+                        <button type="button" data-bs-target="#carouselSaude" data-bs-slide-to="1"></button>
+                    </div>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <div class="text-center p-4">
+                                <img src="src/servicos/consulta_veterinaria.png" alt="Consulta Veterinária"
+                                    class="img-fluid rounded-3 mb-3" style="max-height: 250px; object-fit: contain;">
+                                <h5 class="fw-bold">Consulta Veterinária</h5>
+                                <p class="text-muted">Consulta com veterinário especializado. Avaliação clínica geral,
+                                    orientação nutricional e solicitação de exames quando necessário.</p>
+                                <span class="badge bg-info fs-6 px-3 py-2">R$ 150,00</span>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="text-center p-4">
+                                <img src="src/servicos/vacinacao.png" alt="Vacinação" class="img-fluid rounded-3 mb-3"
+                                    style="max-height: 250px; object-fit: contain;">
+                                <h5 class="fw-bold">Vacinação</h5>
+                                <p class="text-muted">Aplicação de vacinas essenciais (V8/V10 para cães, V4 para gatos)
+                                    e antirrábica. Inclui carteirinha de vacinação.</p>
+                                <span class="badge bg-info fs-6 px-3 py-2">A partir de R$ 80,00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselSaude"
+                        data-bs-slide="prev" aria-label="Serviço anterior">
+                        <span class="carousel-control-prev-icon bg-dark rounded-circle p-3"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselSaude"
+                        data-bs-slide="next" aria-label="Próximo serviço">
+                        <span class="carousel-control-next-icon bg-dark rounded-circle p-3"></span>
+                    </button>
+                </div>
+            </div>
+        </article>
+
+        <!-- HOSPEDAGEM -->
+        <article class="card border-0 shadow-sm mb-5">
+            <div class="card-body p-4">
+                <h3 class="fw-bold mb-3">HOSPEDAGEM</h3>
+                <div class="text-center p-4">
+                    <img src="src/servicos/hospedagem.png" alt="Hotel Pet" class="img-fluid rounded-3 mb-3"
+                        style="max-height: 250px; object-fit: contain;">
+                    <h5 class="fw-bold">Hotel Pet</h5>
+                    <p class="text-muted">Hospedagem diária com alimentação, passeios e monitoramento. Ambiente
+                        climatizado e seguro para seu pet enquanto você viaja.</p>
+                    <span class="badge bg-info fs-6 px-3 py-2">R$ 90,00 / diária</span>
+                    <br>
+                    <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 mt-2">Tele-busca
+                        disponível</span>
+                </div>
+            </div>
+        </article>
+
+    </main>
+
+    <footer class="text-center text-muted py-3 mt-auto" style="font-size: 0.85rem;">
+        <div class="container d-flex justify-content-center gap-4 mb-1">
+            <span>(51) 99999-9999</span>
+            <span>contato@bistecou.com</span>
+            <span>Porto Alegre - RS</span>
+            <a href="http://instagram.com" target="_blank" class="text-muted">Instagram</a>
+        </div>
+        <small>Bisteca Petshop &copy;2026 - Alguns direitos reservados</small>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
