@@ -18,6 +18,14 @@ Sistema de controle de estacionamento em **Node.js**, executado via terminal (CL
 
 Site do **Petshop da Bisteca**, desenvolvido com **HTML5, CSS3, Bootstrap 5 e JavaScript**. Conta com páginas de home, sobre, produtos (carrosséis por categoria), serviços e contato, incluindo formulário de agendamento com validações em JavaScript (bloqueio de datas passadas, validação de horários por dia da semana e confirmação com redirecionamento automático).
 
+### [5-dev-frontend](5-dev-frontend/) — Desenvolvimento de Sistemas Frontend (5º trimestre)
+
+**Série Journal**, aplicação em **React** para catalogar séries assistidas. Permite cadastrar, listar, buscar, editar e excluir séries, com validação de formulários e persistência por uma API REST em Node.js.
+
+### [6-dev-backend](6-dev-backend/) — Desenvolvimento de Sistemas Backend (6º trimestre)
+
+Sistema de controle de planos de operadora com **NestJS**, organizado em microsserviços para gestão, faturamento e consulta de assinaturas ativas. Um API Gateway recebe as requisições e os serviços se comunicam por **RabbitMQ**.
+
 ## Tecnologias utilizadas
 
 | Tecnologia | Onde é utilizada |
@@ -26,6 +34,10 @@ Site do **Petshop da Bisteca**, desenvolvido com **HTML5, CSS3, Bootstrap 5 e Ja
 | **JavaScript / Node.js** | Sistema de estacionamento (CLI) e interatividade do site do petshop |
 | **HTML5 e CSS3** | Estrutura e estilização das páginas do sistema web |
 | **Bootstrap 5** | Layout responsivo e componentes (navbar, modal, carrosséis) |
+| **React, Vite e Material UI** | Interface do catálogo de séries |
+| **TypeScript e NestJS** | Microsserviços de gestão de planos |
+| **RabbitMQ, SQLite e Docker** | Comunicação, armazenamento e execução dos serviços de backend |
+| **Vitest e Testing Library** | Testes automatizados dos projetos de frontend e backend |
 | **Git / GitHub** | Versionamento e publicação dos projetos (GitHub Pages) |
 
 ---

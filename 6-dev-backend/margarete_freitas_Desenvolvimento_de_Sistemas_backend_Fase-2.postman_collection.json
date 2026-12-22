@@ -1,0 +1,361 @@
+{
+  "info": {
+    "_postman_id": "703f57ff-dcee-4eaa-9ae8-9b9f699ec3b6",
+    "name": "margarete_freitas_Desenvolvimento_de_Sistemas_backend_Fase-2",
+    "description": "Sistema de Controle de Planos de Operadora, Fase 2. Todas as requisições passam pelo api-gateway em `localhost:3000`.\n\n**Para subir o sistema:** na pasta `margarete_freitas-desenvol-sistemas-backend-fase-2`, rode `docker compose up -d --build`. O banco do ServicoGestao é populado automaticamente na primeira execução.\n\n**Fluxo sugerido para testar:** consultar `/planosativos/3` (false), registrar um pagamento da assinatura 3 com a data de hoje, e consultar `/planosativos/3` de novo (true).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "22628302"
+  },
+  "item": [
+    {
+      "name": "ServicoGestao",
+      "item": [
+        {
+          "name": "Lista Clientes",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:3000/gestao/clientes",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "gestao",
+                "clientes"
+              ]
+            },
+            "description": "### GET/gestao/clientes\n\nO endpoint recupera uma lista de clientes. A resposta retorna um código de status 200 e um tipo de conteúdo de application/json.\n\n### Request\n\nNenhum body é necessário para esse endpoint."
+          },
+          "response": []
+        },
+        {
+          "name": "Lista Planos",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "localhost:3000/gestao/planos",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "gestao",
+                "planos"
+              ]
+            },
+            "description": "### GET/gestao/planos\n\nO endpoint recupera uma lista de planos. A resposta retorna um código de status 200 e um tipo de conteúdo de application/json.\n\n### Request\n\nNenhum body é necessário para esse endpoint."
+          },
+          "response": []
+        },
+        {
+          "name": "Nova Assinatura",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"codCli\": 3,\r\n    \"codPlano\": 5,\r\n    \"custoFinal\": 10.99,\r\n    \"descricao\": \"Cliente já havia negociado em 2022 e desistido da assinatura.\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:3000/gestao/assinaturas",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "gestao",
+                "assinaturas"
+              ]
+            },
+            "description": "### POST /gestao/assinaturas\n\nEsse endpoint faz uma solicitação HTTP POST para localhost:3000/gestao/assinaturas a fim de adicionar uma assinatura.\n\n#### Request Body\n\n- `codCli` (número): O código do cliente.\n    \n- `codPlano` (número): O código do plano.\n    \n- `custoFinal`(número): O valor que o cliente pagará nesta assinatura durante o período de fidelidade.\n    \n- `descricao` (texto): Descrição preenchida pelo atendente no momento que a venda foi concluída."
+          },
+          "response": []
+        },
+        {
+          "name": "Atualiza Custo Mensal Plano",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"custoMensal\": 29.9\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:3000/gestao/planos/1",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "gestao",
+                "planos",
+                "1"
+              ]
+            },
+            "description": "### PATCH /gestao/planos/:idPlano\n\nO endpoint é usado para atualizar os detalhes de um plano específico. Neste exemplo, o \"1\" se ferere ao ID do plano que se deseja atualizar.\n\n### Request Body\n\nA solicitação deve incluir os seguintes parâmetros no corpo bruto da solicitação:\n\n- `custoMensal`﻿ (número, obrigatório): O custo atualizado do plano."
+          },
+          "response": []
+        },
+        {
+          "name": "Assinaturas Ativos",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:3000/gestao/assinaturas/ATIVOS",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "gestao",
+                "assinaturas",
+                "ATIVOS"
+              ]
+            },
+            "description": "### GET /gestao/assinaturas/ATIVOS\n\nO endpoint recupera uma lista de assinaturas ativas.\n\nUma assinatura é ATIVO se foi paga nos últimos 30 dias, e CANCELADO caso contrário. O campo `dataFim` é a data até a qual o último pagamento mantém a assinatura ativa (último pagamento + 30 dias).\n\n### Request\n\nNenhum body é necessário para esse endpoint."
+          },
+          "response": []
+        },
+        {
+          "name": "Assinaturas Todos",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:3000/gestao/assinaturas/TODOS",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "gestao",
+                "assinaturas",
+                "TODOS"
+              ]
+            },
+            "description": "### GET /gestao/assinaturas/TODOS\n\nO endpoint recupera uma lista de todas as assinaturas.\n\nUma assinatura é ATIVO se foi paga nos últimos 30 dias, e CANCELADO caso contrário. O campo `dataFim` é a data até a qual o último pagamento mantém a assinatura ativa (último pagamento + 30 dias).\n\n### Request\n\nNenhum body é necessário para esse endpoint."
+          },
+          "response": []
+        },
+        {
+          "name": "Assinaturas Cancelados",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:3000/gestao/assinaturas/CANCELADOS",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "gestao",
+                "assinaturas",
+                "CANCELADOS"
+              ]
+            },
+            "description": "### GET /gestao/assinaturas/CANCELADOS\n\nO endpoint recupera uma lista de assinaturas canceladas.\n\nUma assinatura é ATIVO se foi paga nos últimos 30 dias, e CANCELADO caso contrário. O campo `dataFim` é a data até a qual o último pagamento mantém a assinatura ativa (último pagamento + 30 dias).\n\n### Request\n\nNenhum body é necessário para esse endpoint."
+          },
+          "response": []
+        },
+        {
+          "name": "Assinaturas por Cliente",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:3000/gestao/assinaturascliente/1",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "gestao",
+                "assinaturascliente",
+                "1"
+              ]
+            },
+            "description": "### GET /gestao/assinaturascliente/:codcli\n\nO endpoint recupera a lista de assinaturas do cliente informado, com o status de cada uma.\n\n### Request\n\nNenhum body é necessário para esse endpoint."
+          },
+          "response": []
+        },
+        {
+          "name": "Assinaturas por Plano",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:3000/gestao/assinaturasplano/1",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "gestao",
+                "assinaturasplano",
+                "1"
+              ]
+            },
+            "description": "### GET /gestao/assinaturasplano/:codplano\n\nO endpoint recupera a lista de assinaturas de um plano.\n\n### Request\n\nNenhum body é necessário para esse endpoint."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "ServicoFaturamento",
+      "item": [
+        {
+          "name": "Registrar Pagamento",
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "// Usa a data de hoje, para o pagamento sempre reativar a assinatura\nconst hoje = new Date();\npm.variables.set('dia', hoje.getDate());\npm.variables.set('mes', hoje.getMonth() + 1);\npm.variables.set('ano', hoje.getFullYear());\n"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"dia\": {{dia}},\n    \"mes\": {{mes}},\n    \"ano\": {{ano}},\n    \"codAss\": 3,\n    \"valorPago\": 42.4\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:3000/registrarpagamento",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "registrarpagamento"
+              ]
+            },
+            "description": "### POST /registrarpagamento\n\nRegistra o pagamento de uma assinatura. O ServicoFaturamento confere com o ServicoGestao se a assinatura existe, grava o pagamento no seu banco e publica os eventos `PagamentoPlanoServicoGestao` e `PagamentoPlanoServicoPlanosAtivos`.\n\n**Corpo:** `dia`, `mes`, `ano` (data do pagamento), `codAss` (código da assinatura) e `valorPago`.\n\nA data do pagamento é preenchida automaticamente com a data de hoje (aba Scripts).\n\n**Respostas:** 201 sem corpo (pagamento registrado); 400 para data inválida; 404 se a assinatura não existir; 503 se o ServicoGestao estiver fora do ar."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "ServicoPlanosAtivos",
+      "item": [
+        {
+          "name": "Consultar Plano Ativo",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "localhost:3000/planosativos/3",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "planosativos",
+                "3"
+              ]
+            },
+            "description": "### GET /planosativos/:codass\n\nResponde `true` ou `false`: a assinatura está ativa? Consulta primeiro a cache do ServicoPlanosAtivos. Se a assinatura não estiver nela, pergunta ao ServicoGestao e guarda a resposta. Quando um pagamento é registrado, a assinatura sai da cache, e a próxima consulta busca a informação atualizada. Uma assinatura inexistente responde `false`."
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}

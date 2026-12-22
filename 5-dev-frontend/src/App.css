@@ -1,0 +1,158 @@
+:root {
+  --error: #d32f2f;
+  --error-bg: rgba(211, 47, 47, 0.08);
+  --success: #2e7d32;
+  --success-bg: rgba(46, 125, 50, 0.1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --error: #ff6b6b;
+    --error-bg: rgba(255, 107, 107, 0.12);
+    --success: #81c784;
+    --success-bg: rgba(129, 199, 132, 0.12);
+  }
+}
+
+#root {
+  text-align: left;
+  padding: 0 24px 48px;
+}
+
+/* ---- NavBar ---- */
+.navbar {
+  display: flex;
+  gap: 8px;
+  padding: 16px 0;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-link {
+  font: inherit;
+  font-size: 16px;
+  padding: 8px 14px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: none;
+  color: var(--text);
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.nav-link:hover {
+  background: var(--code-bg);
+  color: var(--text-h);
+}
+
+.nav-link.ativo {
+  background: var(--accent-bg);
+  border-color: var(--accent-border);
+  color: var(--accent);
+}
+
+/* ---- Formulário ---- */
+form {
+  display: grid;
+  gap: 16px;
+  max-width: 480px;
+  margin-bottom: 32px;
+}
+
+form div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+label {
+  font-size: 14px;
+  color: var(--text-h);
+}
+
+input {
+  font: inherit;
+  font-size: 16px;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--text-h);
+}
+
+input:focus {
+  outline: 2px solid var(--accent-border);
+  border-color: var(--accent);
+}
+
+.input-erro {
+  border-color: var(--error);
+  background: var(--error-bg);
+}
+
+.erro {
+  font-size: 13px;
+  color: var(--error);
+}
+
+.sucesso {
+  padding: 10px 14px;
+  margin-bottom: 20px;
+  border: 1px solid var(--success);
+  border-radius: 6px;
+  background: var(--success-bg);
+  color: var(--success);
+  font-size: 15px;
+}
+
+/* ---- Tabela ---- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  margin-top: 16px;
+}
+
+th, td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+th {
+  color: var(--text-h);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+tbody tr:hover {
+  background: var(--code-bg);
+}
+
+td button {
+  font: inherit;
+  font-size: 13px;
+  padding: 5px 10px;
+  margin-right: 6px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  background: var(--bg);
+  color: var(--text-h);
+  cursor: pointer;
+}
+
+td button:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+button[type="submit"] {
+  font: inherit;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+  justify-self: start;
+}
